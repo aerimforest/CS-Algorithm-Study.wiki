@@ -7,6 +7,6 @@
 
 ### ✏️ 알고리즘 문제
 |문제|분류|
-|:--:|:--:|
+|--|--|
 |[[1463] 1로 만들기](https://www.acmicpc.net/problem/1463)|`dp`|
 |[[10211] Maximum Subarray](https://www.acmicpc.net/problem/10211)|`dp` `브루트포스`|
