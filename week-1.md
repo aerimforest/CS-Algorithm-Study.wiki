@@ -9,3 +9,5 @@
 |[[10211] Maximum Subarray](https://www.acmicpc.net/problem/10211)|`dp` `브루트포스`|
 |[[17413] 단어 뒤집기2](https://www.acmicpc.net/problem/17413)|`구현` `문자열` `스택`|
 |[[20291] 파일 정리](https://www.acmicpc.net/problem/20291)|`문자열` `정렬`|
+|[[1914] 하노이 탑](https://www.acmicpc.net/problem/1914)|`재귀`|
+|[[2630] 색종이 만들기](https://www.acmicpc.net/problem/2630)|`분할 정복` `재귀`|
