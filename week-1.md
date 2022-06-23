@@ -11,3 +11,5 @@
 |[[20291] 파일 정리](https://www.acmicpc.net/problem/20291)|`문자열` `정렬`|
 |[[1914] 하노이 탑](https://www.acmicpc.net/problem/1914)|`재귀`|
 |[[2630] 색종이 만들기](https://www.acmicpc.net/problem/2630)|`분할 정복` `재귀`|
+|[[14501] 퇴사](https://www.acmicpc.net/problem/14501)|`dp` `브루트포스`|
+|[[10974] 모든 순열](https://www.acmicpc.net/problem/10974)|`브루트포스` `백트래킹`|
