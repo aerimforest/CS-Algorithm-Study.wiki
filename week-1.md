@@ -13,3 +13,5 @@
 |[[2630] 색종이 만들기](https://www.acmicpc.net/problem/2630)|`분할 정복` `재귀`|
 |[[14501] 퇴사](https://www.acmicpc.net/problem/14501)|`dp` `브루트포스`|
 |[[10974] 모든 순열](https://www.acmicpc.net/problem/10974)|`브루트포스` `백트래킹`|
+|[[1966] 프린터 큐](https://www.acmicpc.net/problem/1966)|`구현` `시뮬레이션` `큐`|
+|[[14503] 로봇 청소기](https://www.acmicpc.net/problem/14503)|`구현` `시뮬레이션`|
