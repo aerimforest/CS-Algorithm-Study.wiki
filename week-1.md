@@ -15,3 +15,5 @@
 |[[10974] 모든 순열](https://www.acmicpc.net/problem/10974)|`브루트포스` `백트래킹`|
 |[[1966] 프린터 큐](https://www.acmicpc.net/problem/1966)|`구현` `시뮬레이션` `큐`|
 |[[14503] 로봇 청소기](https://www.acmicpc.net/problem/14503)|`구현` `시뮬레이션`|
+|[[1388] 바닥 장식](https://www.acmicpc.net/problem/1388)|`bfs` `dfs`|
+|[[2606] 바이러스](https://www.acmicpc.net/problem/2606)|`bfs` `dfs`|
