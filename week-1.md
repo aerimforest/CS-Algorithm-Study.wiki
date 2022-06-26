@@ -17,3 +17,5 @@
 |[[14503] 로봇 청소기](https://www.acmicpc.net/problem/14503)|`구현` `시뮬레이션`|
 |[[1388] 바닥 장식](https://www.acmicpc.net/problem/1388)|`bfs` `dfs`|
 |[[2606] 바이러스](https://www.acmicpc.net/problem/2606)|`bfs` `dfs`|
+|[[16505] 별](https://www.acmicpc.net/problem/16505)|`구현` `재귀`|
+|[[8896] 가위 바위 보](https://www.acmicpc.net/problem/8896)|`구현`|
