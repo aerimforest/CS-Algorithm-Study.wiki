@@ -9,3 +9,5 @@
 |[[18111] 마인크래프트](https://www.acmicpc.net/problem/18111)|`구현` `브루트포스`|
 |[[1347] 미로 만들기](https://www.acmicpc.net/problem/1347)|`구현` `시뮬레이션`|
 |[[2757] 엑셀](https://www.acmicpc.net/problem/2757)|`구현` `문자열`|
+|[[13522] Compiler](https://www.acmicpc.net/problem/13522)|`bfs` `브루트포스`|
+|[[4963] 섬의 개수](https://www.acmicpc.net/problem/4963)|`dfs` `bfs`|
