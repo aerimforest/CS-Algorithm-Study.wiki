@@ -21,3 +21,5 @@
 |[[8896] 가위 바위 보](https://www.acmicpc.net/problem/8896)|`구현`|
 |[[2504] 괄호의 값](https://www.acmicpc.net/problem/2504)|`구현` `스택` `재귀`|
 |[[18111] 마인크래프트](https://www.acmicpc.net/problem/18111)|`구현` `브루트포스`|
+|[[1347] 미로 만들기](https://www.acmicpc.net/problem/1347)|`구현` `시뮬레이션`|
+|[[2757] 엑셀](https://www.acmicpc.net/problem/2757)|`구현` `문자열`|
