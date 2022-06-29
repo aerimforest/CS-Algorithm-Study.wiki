@@ -11,3 +11,5 @@
 |[[2757] 엑셀](https://www.acmicpc.net/problem/2757)|`구현` `문자열`|
 |[[13522] Compiler](https://www.acmicpc.net/problem/13522)|`bfs` `브루트포스`|
 |[[4963] 섬의 개수](https://www.acmicpc.net/problem/4963)|`dfs` `bfs`|
+|[[1244] 스위치 켜고 끄기](https://www.acmicpc.net/problem/1244)|`구현` `시뮬레이션`|
+|[[3687] 성냥개비](https://www.acmicpc.net/problem/3687)|`dp` `그리디`|
